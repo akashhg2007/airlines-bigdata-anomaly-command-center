@@ -1,0 +1,66 @@
+version: "3.8"
+
+services:
+  namenode:
+    image: apache/hadoop:3.3.6
+    container_name: hadoop-namenode
+    hostname: namenode
+    command: ["hdfs", "namenode"]
+    ports:
+      - "9870:9870" # NameNode Web UI
+      - "9000:9000" # HDFS Default FS
+    env_file:
+      - ./hadoop.env
+    environment:
+      ENSURE_NAMENODE_DIR: "/hadoop/dfs/name"
+    volumes:
+      - hadoop_namenode:/hadoop/dfs/name
+      - ../:/workspace
+
+  datanode:
+    image: apache/hadoop:3.3.6
+    container_name: hadoop-datanode
+    hostname: datanode
+    command: ["hdfs", "datanode"]
+    ports:
+      - "9864:9864" # DataNode Web UI
+    depends_on:
+      - namenode
+    env_file:
+      - ./hadoop.env
+    volumes:
+      - hadoop_datanode:/hadoop/dfs/data
+
+  resourcemanager:
+    image: apache/hadoop:3.3.6
+    container_name: hadoop-resourcemanager
+    hostname: resourcemanager
+    command: ["yarn", "resourcemanager"]
+    ports:
+      - "8088:8088" # YARN Web UI (ResourceManager)
+      - "8032:8032" # YARN RPC
+    depends_on:
+      - namenode
+      - datanode
+    env_file:
+      - ./hadoop.env
+    volumes:
+      - ../:/workspace
+
+  nodemanager:
+    image: apache/hadoop:3.3.6
+    container_name: hadoop-nodemanager
+    hostname: nodemanager
+    command: ["yarn", "nodemanager"]
+    ports:
+      - "8042:8042" # NodeManager Web UI
+    depends_on:
+      - resourcemanager
+    env_file:
+      - ./hadoop.env
+    volumes:
+      - ../:/workspace
+
+volumes:
+  hadoop_namenode:
+  hadoop_datanode:

@@ -1,0 +1,172 @@
+{
+    "Latest_Batch_Time": "10:59:03",
+    "Batch_Size": 50,
+    "Anomalies_In_Batch": 3,
+    "Recent_Flights": [
+        {
+            "Timestamp": "10:59:03",
+            "Flight": "UA 491",
+            "Origin": "DEN",
+            "Dest": "ORD",
+            "DepDelay": 12,
+            "ArrDelay": 15,
+            "TaxiOut": 17,
+            "Severity": "NORMAL",
+            "Reason": "On-Time Operations"
+        },
+        {
+            "Timestamp": "10:59:03",
+            "Flight": "DL 490",
+            "Origin": "LAX",
+            "Dest": "JFK",
+            "DepDelay": -3,
+            "ArrDelay": -4,
+            "TaxiOut": 8,
+            "Severity": "NORMAL",
+            "Reason": "On-Time Operations"
+        },
+        {
+            "Timestamp": "10:59:03",
+            "Flight": "DL 741",
+            "Origin": "SFO",
+            "Dest": "ORD",
+            "DepDelay": 19,
+            "ArrDelay": 19,
+            "TaxiOut": 12,
+            "Severity": "NORMAL",
+            "Reason": "On-Time Operations"
+        },
+        {
+            "Timestamp": "10:59:03",
+            "Flight": "B6 695",
+            "Origin": "ATL",
+            "Dest": "JFK",
+            "DepDelay": 0,
+            "ArrDelay": 11,
+            "TaxiOut": 16,
+            "Severity": "NORMAL",
+            "Reason": "On-Time Operations"
+        },
+        {
+            "Timestamp": "10:59:03",
+            "Flight": "AA 254",
+            "Origin": "JFK",
+            "Dest": "BOS",
+            "DepDelay": 1,
+            "ArrDelay": -1,
+            "TaxiOut": 12,
+            "Severity": "NORMAL",
+            "Reason": "On-Time Operations"
+        },
+        {
+            "Timestamp": "10:59:03",
+            "Flight": "UA 217",
+            "Origin": "MIA",
+            "Dest": "ATL",
+            "DepDelay": -10,
+            "ArrDelay": 3,
+            "TaxiOut": 15,
+            "Severity": "NORMAL",
+            "Reason": "On-Time Operations"
+        },
+        {
+            "Timestamp": "10:59:03",
+            "Flight": "WN 967",
+            "Origin": "SFO",
+            "Dest": "SEA",
+            "DepDelay": 7,
+            "ArrDelay": 11,
+            "TaxiOut": 15,
+            "Severity": "NORMAL",
+            "Reason": "On-Time Operations"
+        },
+        {
+            "Timestamp": "10:59:03",
+            "Flight": "AS 702",
+            "Origin": "DEN",
+            "Dest": "ATL",
+            "DepDelay": 2,
+            "ArrDelay": 2,
+            "TaxiOut": 8,
+            "Severity": "NORMAL",
+            "Reason": "On-Time Operations"
+        },
+        {
+            "Timestamp": "10:59:03",
+            "Flight": "WN 203",
+            "Origin": "ORD",
+            "Dest": "LAX",
+            "DepDelay": 0,
+            "ArrDelay": -2,
+            "TaxiOut": 11,
+            "Severity": "NORMAL",
+            "Reason": "On-Time Operations"
+        },
+        {
+            "Timestamp": "10:59:03",
+            "Flight": "WN 565",
+            "Origin": "ATL",
+            "Dest": "MIA",
+            "DepDelay": -10,
+            "ArrDelay": -6,
+            "TaxiOut": 21,
+            "Severity": "NORMAL",
+            "Reason": "On-Time Operations"
+        },
+        {
+            "Timestamp": "10:59:03",
+            "Flight": "B6 497",
+            "Origin": "ATL",
+            "Dest": "JFK",
+            "DepDelay": 21,
+            "ArrDelay": 31,
+            "TaxiOut": 16,
+            "Severity": "NORMAL",
+            "Reason": "On-Time Operations"
+        },
+        {
+            "Timestamp": "10:59:03",
+            "Flight": "NK 886",
+            "Origin": "ATL",
+            "Dest": "SEA",
+            "DepDelay": 5,
+            "ArrDelay": -8,
+            "TaxiOut": 17,
+            "Severity": "NORMAL",
+            "Reason": "On-Time Operations"
+        },
+        {
+            "Timestamp": "10:59:03",
+            "Flight": "AS 376",
+            "Origin": "LAX",
+            "Dest": "JFK",
+            "DepDelay": 25,
+            "ArrDelay": 19,
+            "TaxiOut": 8,
+            "Severity": "NORMAL",
+            "Reason": "On-Time Operations"
+        },
+        {
+            "Timestamp": "10:59:03",
+            "Flight": "UA 546",
+            "Origin": "ORD",
+            "Dest": "DFW",
+            "DepDelay": 3,
+            "ArrDelay": -10,
+            "TaxiOut": 11,
+            "Severity": "NORMAL",
+            "Reason": "On-Time Operations"
+        },
+        {
+            "Timestamp": "10:59:03",
+            "Flight": "AA 653",
+            "Origin": "ORD",
+            "Dest": "JFK",
+            "DepDelay": -1,
+            "ArrDelay": 6,
+            "TaxiOut": 16,
+            "Severity": "NORMAL",
+            "Reason": "On-Time Operations"
+        }
+    ]
+}

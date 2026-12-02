@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<configuration>
+    <!-- Default FileSystem URI pointing to HDFS NameNode -->
+    <property>
+        <name>fs.defaultFS</name>
+        <value>hdfs://localhost:9000</value>
+        <description>The name of the default file system. A URI whose scheme and authority determine the FileSystem implementation.</description>
+    </property>
+
+    <!-- Temporary directories for Hadoop data -->
+    <property>
+        <name>hadoop.tmp.dir</name>
+        <value>/hadoop/data/tmp</value>
+        <description>A base for other temporary directories.</description>
+    </property>
+
+    <property>
+        <name>io.file.buffer.size</name>
+        <value>131072</value>
+        <description>The size of read/write buffer used in SequenceFiles (128 KB).</description>
+    </property>
+</configuration>

@@ -1,0 +1,38 @@
+[
+    {
+        "Dataset_Size": 25000,
+        "Generation_Time_s": 0.33,
+        "Cleaning_Transform_Time_s": 0.01,
+        "Anomaly_Detection_Time_s": 1.8,
+        "Total_Compute_Time_s": 1.81,
+        "Throughput_Records_Per_Sec": 13839.4,
+        "Memory_Usage_MB": 8.08
+    },
+    {
+        "Dataset_Size": 50000,
+        "Generation_Time_s": 0.66,
+        "Cleaning_Transform_Time_s": 0.02,
+        "Anomaly_Detection_Time_s": 3.34,
+        "Total_Compute_Time_s": 3.35,
+        "Throughput_Records_Per_Sec": 14914.1,
+        "Memory_Usage_MB": 17.61
+    },
+    {
+        "Dataset_Size": 100000,
+        "Generation_Time_s": 1.32,
+        "Cleaning_Transform_Time_s": 0.03,
+        "Anomaly_Detection_Time_s": 6.7,
+        "Total_Compute_Time_s": 6.73,
+        "Throughput_Records_Per_Sec": 14855.9,
+        "Memory_Usage_MB": 35.21
+    },
+    {
+        "Dataset_Size": 200000,
+        "Generation_Time_s": 2.71,
+        "Cleaning_Transform_Time_s": 0.06,
+        "Anomaly_Detection_Time_s": 13.35,
+        "Total_Compute_Time_s": 13.41,
+        "Throughput_Records_Per_Sec": 14915.7,
+        "Memory_Usage_MB": 70.42
+    }
+]

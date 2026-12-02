@@ -1,0 +1,29 @@
+[
+    {
+        "Timestamp": "10:59:03",
+        "Flight": "UA 185",
+        "Route": "JFK \u2794 DEN",
+        "ArrDelay": 212,
+        "TaxiOut": 16,
+        "Severity": "CRITICAL",
+        "Reason": "Severe In-Flight Holding / Diversion (212m delay)"
+    },
+    {
+        "Timestamp": "10:59:03",
+        "Flight": "NK 693",
+        "Route": "SFO \u2794 SEA",
+        "ArrDelay": 116,
+        "TaxiOut": 84,
+        "Severity": "HIGH",
+        "Reason": "FAA Tarmac Rule Breach: Excessive Taxi-Out (84m)"
+    },
+    {
+        "Timestamp": "10:59:03",
+        "Flight": "WN 262",
+        "Route": "SEA \u2794 DFW",
+        "ArrDelay": 151,
+        "TaxiOut": 77,
+        "Severity": "HIGH",
+        "Reason": "FAA Tarmac Rule Breach: Excessive Taxi-Out (77m)"
+    }
+]

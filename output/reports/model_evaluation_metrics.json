@@ -1,0 +1,29 @@
+{
+    "Total_Records": 49997,
+    "Ground_Truth_Anomalies": 1050,
+    "Detected_Anomalies": 1267,
+    "True_Positives": 1050,
+    "False_Positives": 217,
+    "False_Negatives": 0,
+    "True_Negatives": 48730,
+    "Precision": 0.8287,
+    "Recall": 1.0,
+    "F1_Score": 0.9063,
+    "Accuracy": 0.9957,
+    "Isolation_Forest_Detections": 986,
+    "ZScore_Detections": 860,
+    "Business_Rule_Detections": 1049,
+    "Multi_Method_Consensus": 1015,
+    "Total_Network_Financial_Loss_USD": 120698772.48,
+    "Anomaly_Financial_Loss_USD": 39883580.88,
+    "Cascading_Reactionary_Edges": 118,
+    "XAI_Global_Feature_Importance": {
+        "ArrDelay": 25.53,
+        "DelayPercentage": 19.42,
+        "DepDelay": 15.52,
+        "TaxiOut": 14.79,
+        "TaxiOutRatio": 13.35,
+        "FlightDuration": 7.52,
+        "Distance": 3.87
+    }
+}
